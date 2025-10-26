@@ -1,0 +1,7 @@
+package com.example.demo.Service;
+
+import com.baomidou.mybatisplus.extension.service.IService;
+import com.example.demo.model.User;
+
+public interface Server extends IService<User> {
+}

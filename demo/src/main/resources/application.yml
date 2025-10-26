@@ -1,0 +1,41 @@
+# 应用服务 WEB 访问端口
+server:
+  port: 8080 #端口号可以自定义
+spring:
+  devtools:    #这个就是前面我下的热部署,自行了解
+    restart:
+      enabled: true  #开启
+      additional-paths: src/main/java
+      exclude: WEB-INF/**
+  freemarker:
+    cache: false
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root #自己的数据库账号
+    password: Lccc2004  #自己的密码
+    url: jdbc:mysql://localhost:3306/ahaha  #"?"号前面是数据库名称  "///"默认为localhost:3306 如果你的不是默认端口自行修改
+
+
+
+
+
+
+
+
+
+
+
+
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+logging:
+  level:
+    com:
+      stxy:
+        chefu:
+          business:
+            mvc:
+              mapper: debug

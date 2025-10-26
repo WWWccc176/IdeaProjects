@@ -1,0 +1,30 @@
+server:
+  port: 8080 #端口号可以自定义
+spring:
+  devtools:
+    restart:
+      enabled: true  #开启
+      additional-paths: src/main/java
+      exclude: WEB-INF/**
+  freemarker:
+    cache: false
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root #自己的数据库账号
+    password: Lccc2004  #自己的密码
+    url: jdbc:mysql:///test?characterEncoding=utf-8&serverTimezone=UTC
+
+  #配置MP和在控制台打印sql语句
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+logging:
+  level:
+    com:
+      stxy:
+        chefu:
+          business:
+            mvc:
+              mapper: debug

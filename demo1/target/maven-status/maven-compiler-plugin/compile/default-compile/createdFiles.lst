@@ -1,0 +1,5 @@
+com\example\demo\dao\Userinf.class
+com\example\demo\mapper\Userinfmapper.class
+com\example\demo\server\impl\Userinfserviceimpl.class
+com\example\demo\server\Userinfservice.class
+com\example\demo\Demo1Application.class
